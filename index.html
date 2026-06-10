@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Vehículos</title>
+</head>
+<body>
+
+<h1>Sistema de Control de Vehículos</h1>
+
+<input type="text" id="codigo" placeholder="Código">
+<input type="text" id="marca" placeholder="Marca">
+<input type="text" id="modelo" placeholder="Modelo">
+<input type="number" id="anio" placeholder="Año">
+<input type="number" id="precio" placeholder="Precio">
+
+<button id="guardar">Guardar Vehículo</button>
+
+<h3>Vehículos registrados: <span id="totalVehiculos">0</span></h3>
+<h3>Valor total del inventario: <span id="valorInventario">L. 0.00</span></h3>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Año</th>
+            <th>Precio</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody id="tablaVehiculos"></tbody>
+</table>
+
+<script src="renderer.js"></script>
+
+</body>
+</html>
